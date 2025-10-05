@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="accent_yellow">#FFC107</color>
+
+    <color name="primary_light">#00796B</color>         <color name="on_primary_light">#FFFFFF</color>       <color name="background_light">#F5F5F5</color>      <color name="on_background_light">#1C1C1E</color>   <color name="surface_light">#FFFFFF</color>         <color name="on_surface_light">#1C1C1E</color>      <color name="on_surface_variant_light">#757575</color> <color name="chart_color_1">#42A5F5</color>
+    <color name="chart_color_2">#66BB6A</color>
+    <color name="chart_color_3">#FFA726</color>
+</resources>

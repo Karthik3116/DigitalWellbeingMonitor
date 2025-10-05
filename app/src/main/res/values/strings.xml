@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DigitalWellbeingMonitor</string>
+    <string name="accessibility_service_description">This app uses Accessibility services to monitor app usage and interactions like scrolls to provide insights into your digital wellbeing. All data stays on your device.</string>
+</resources>
